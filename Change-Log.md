@@ -1,5 +1,10 @@
 # Class Hall Change Log
 
+## Version 0.0.5
+* Removed previously needed Event Handlers
+* Overridden OrderHall_CheckCommandBar() Blizzard UI Function to hide command bar.
+* Possibly Fixed Issue #1.
+
 ## Version 0.0.4
 * Added Blizzard Interface options panel.
 * Added Option to enable or disable printout debug
