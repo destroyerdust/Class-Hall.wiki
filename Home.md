@@ -5,12 +5,14 @@ When playing wow beta, I got fed up with the class (order) hall bar so I removed
 ## Features
 * Class Hall UI Bar Removed.
 * Mini-map icon with mouseover tool-tip information about followers.
+* Troop Health.
+* Slash Commands.
+* Debug Output.
 
 ## Planned Future Features
-* Troop Health - In Dev.
+* Remove Class Hall Bar when changing zones into the class hall. - In Dev
 * Frame that displays information. - In Dev.
 * Option to show frame or mouse over tool-tip.
-* Slash Commands.
 
 ## Known Issues
 * Initial Load sometimes doesn't work. As a temp fix, if the bar appears still, type '/script ReloadUI()' to reload your UI and it should disappear.
