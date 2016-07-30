@@ -1,6 +1,8 @@
 ## Description
 
-When playing wow beta, I got fed up with the class (order) hall bar so I removed it and added a minimap icon tool-tip to show information. 
+When playing wow beta, I got fed up with the class (order) hall bar so I removed it.
+
+Class Hall was set out to remove that bar, and then report the data in multiple ways back to the user. 
 
 ## Features
 * Class Hall UI Bar Removed.
@@ -8,6 +10,7 @@ When playing wow beta, I got fed up with the class (order) hall bar so I removed
 * Troop Health.
 * Slash Commands.
 * Debug Output.
+* Data Text (In Beta Stage)
 
 ## Planned Future Features
 * Remove Class Hall Bar when changing zones into the class hall. - In Dev
@@ -16,7 +19,7 @@ When playing wow beta, I got fed up with the class (order) hall bar so I removed
 * Performance Enhancements.
 
 ## Known Issues
-* Initial Load sometimes doesn't work. As a temp fix, if the bar appears still, type '/script ReloadUI()' to reload your UI and it should disappear.
+* Too good to be true...None.
 
 ## Feature Request or Bugs
 Leave a comment or head to [ClassHall Issue Tracker](https://github.com/destroyerdust/Class-Hall/issues) and leave a new issue.
