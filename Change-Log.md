@@ -1,7 +1,10 @@
 # Class Hall Change Log
 
+## Version 0.0.6
+* Resolved issue #10.
+
 ## Version 0.0.5
-* Removed previously needed Event Handlers
+* Removed previously needed Event Handlers.
 * Overridden OrderHall_CheckCommandBar() Blizzard UI Function to hide command bar.
 * Possibly Fixed Issue #1.
 
