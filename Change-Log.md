@@ -1,5 +1,8 @@
 # Class Hall Change Log
 
+## Version 1.0.0
+* Merged beta into master and release V1.0.0
+
 ## Version 0.0.7
 * Resolved issues #13 and #11.
 
